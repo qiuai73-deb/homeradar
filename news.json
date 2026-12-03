@@ -1,188 +1,188 @@
 {
-  "updated": "2026-12-02T22:05:58.351222+00:00",
-  "updated_beijing": "2026-12-02 22:05 北京时间",
+  "updated": "2026-12-03T10:05:56.426412+00:00",
+  "updated_beijing": "2026-12-03 10:05 北京时间",
   "important": [
     {
-      "title": "贾康：AI冲击就业已成事实，须落实就业优先政策",
-      "url": "https://www.caixin.com/2026-12-02/102511016.html",
-      "summary": "AI对就业冲击显现，政策需强化就业优先。",
+      "title": "曾主政海南、湖南 63岁中央委员沈晓明落马",
+      "url": "https://china.caixin.com/2026-12-02/102511084.html",
+      "summary": "中央委员沈晓明涉嫌严重违纪违法被查",
       "source": "财新"
     },
     {
-      "title": "黄仁勋缺席华盛顿GTC，英伟达宣布聚焦美国本土制造与太空算力合作",
-      "url": "https://www.caixin.com/2026-12-02/102511043.html",
-      "summary": "英伟达战略转向本土制造与太空算力。",
+      "title": "14年敛财1.44亿元 蒙古族女高官王莉霞一审被判无期",
+      "url": "https://china.caixin.com/2026-12-02/102511037.html",
+      "summary": "王莉霞敛财1.44亿被判无期徒刑",
       "source": "财新"
     },
     {
-      "title": "爱沙尼亚全面关闭对俄边境，俄称将采取必要措施报复",
-      "url": "https://www.caixin.com/2026-12-02/102511081.html",
-      "summary": "爱沙尼亚关闭对俄边境，俄乌紧张升级。",
+      "title": "美国新法案扩大光刻机限制遭荷兰反对",
+      "url": "https://cxdata.caixin.com/GeoFinAtlas/?id=a499945c066340f2a9f32323c0381ee3",
+      "summary": "美国扩大光刻机限制遭荷兰反对",
       "source": "财新"
     },
     {
-      "title": "美通过法案要求数据中心承担新增电力成本",
-      "url": "https://www.caixin.com/2026-12-02/102511056.html",
-      "summary": "美立法要求数据中心承担电力成本。",
-      "source": "财新"
-    },
-    {
-      "title": "人事观察：内蒙古党委换届，64岁王伟中当选书记",
-      "url": "https://china.caixin.com/2026-12-02/102510951.html",
-      "summary": "王伟中当选内蒙古党委书记。",
-      "source": "财新"
-    },
-    {
-      "title": "中国科技巨头业绩报喜，加速转向国产芯片",
-      "url": "https://www.kuzaobao.com/news/china/202612/0286612.html",
-      "summary": "科技巨头业绩向好，加速国产芯片替代。",
-      "source": "联合早报"
-    },
-    {
-      "title": "中国组织海空联合战备巡航，回应日本一系列主权挑衅",
-      "url": "https://www.kuzaobao.com/news/china/202612/0286610.html",
-      "summary": "中国海空联合巡航反制日本挑衅。",
-      "source": "联合早报"
-    },
-    {
-      "title": "DeepSeek推理验证昇腾950DT：低并发性能逼近竞品，高并发仍有差距",
-      "url": "https://wallstreetcn.com/articles/3787173",
-      "summary": "昇腾950DT低并发性能接近国际竞品。",
+      "title": "美众议院下周预计将就永久禁止中国汽车进入美国进行投票",
+      "url": "https://wallstreetcn.com/articles/3787281",
+      "summary": "美众议院拟投票永久禁止中国汽车",
       "source": "华尔街见闻"
     },
     {
-      "title": "市场监管总局：强化重点领域反垄断监管，加强算法共谋等新型行为研究",
-      "url": "https://wallstreetcn.com/articles/3787198",
-      "summary": "反垄断监管聚焦算法共谋等新型行为。",
+      "title": "美国议员称黄仁勋承认部分英伟达芯片被运到中国 外交部回应",
+      "url": "https://wallstreetcn.com/articles/3787274",
+      "summary": "外交部回应英伟达芯片输华管制问题",
       "source": "华尔街见闻"
     },
     {
-      "title": "马斯克谈超级智能：数字智能终将远超人类，但人类仍是文明兜底",
-      "url": "https://wallstreetcn.com/articles/3787171",
-      "summary": "马斯克称数字智能将远超人类。",
+      "title": "新央企来了 中国特种化工集团组建",
+      "url": "https://finance.eastmoney.com/a/202612033945822611.html",
+      "summary": "中国特种化工集团组建 新央企诞生",
+      "source": "东财"
+    },
+    {
+      "title": "华为领航 国产算力大势所趋",
+      "url": "https://finance.eastmoney.com/a/202612033945889737.html",
+      "summary": "华为引领国产算力替代加速",
+      "source": "东财"
+    },
+    {
+      "title": "德银：DeepSeek在昇腾上推理毛利率或达80%",
+      "url": "https://wallstreetcn.com/articles/3787259",
+      "summary": "DeepSeek昇腾推理毛利率或达80%",
       "source": "华尔街见闻"
     },
     {
-      "title": "美国政府称AI尚未对加密技术构成广泛威胁，敦促加快网络安全升级",
-      "url": "https://wallstreetcn.com/articles/3787222",
-      "summary": "美政府称AI对加密威胁有限但需升级安全。",
+      "title": "野村眼中未来两年的中国AI：云投资仍然不足、国产替代加速、光通信走向分化",
+      "url": "https://wallstreetcn.com/articles/3787260",
+      "summary": "野村称中国AI国产替代加速但云投资不足",
       "source": "华尔街见闻"
     },
     {
-      "title": "特朗普：美国已无意与伊朗达成协议",
-      "url": "https://finance.eastmoney.com/a/202612023944881413.html",
-      "summary": "特朗普称无意与伊朗达成协议。",
-      "source": "东方财富"
+      "title": "AI的“达摩克利斯之剑”高悬 加密体系转向后量子密码刻不容缓",
+      "url": "https://wallstreetcn.com/articles/3787271",
+      "summary": "AI威胁加密体系 后量子密码迁移紧迫",
+      "source": "华尔街见闻"
     },
     {
-      "title": "5连板牛股紧急澄清昇腾概念",
-      "url": "https://finance.eastmoney.com/a/202612023944761463.html",
-      "summary": "五连板股澄清与昇腾概念无关。",
-      "source": "东方财富"
+      "title": "400亿美元大单 马斯克旗下Terafab考虑向ASML采购光刻机",
+      "url": "https://wallstreetcn.com/articles/3787258",
+      "summary": "马斯克旗下公司拟400亿美元采购光刻机",
+      "source": "华尔街见闻"
     },
     {
-      "title": "AI先于量子摧毁密码学，区块链根基不再？",
-      "url": "https://t.10jqka.com.cn/pid_737536136.shtml",
-      "summary": "AI对密码学构成现实威胁。",
+      "title": "亚马逊云技术大会要点：明年AI迎来生产拐点 抢占智能体控制枢纽",
+      "url": "https://t.10jqka.com.cn/pid_737979287.shtml",
+      "summary": "亚马逊云大会称明年AI迎生产拐点",
       "source": "同花顺"
     },
     {
-      "title": "Anthropic密码学突破，网络安全概念走强",
-      "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-02/doc-inkatvvi0962993.shtml",
-      "summary": "Anthropic突破带动网络安全概念走强。",
-      "source": "新浪"
+      "title": "英伟达CEO黄仁勋亮相GTC 呼吁加快AI技术发展",
+      "url": "https://finance.eastmoney.com/a/202612033945932630.html",
+      "summary": "黄仁勋GTC呼吁加快AI技术发展",
+      "source": "东财"
+    },
+    {
+      "title": "“史上最强厄尔尼诺”来了 世界气象组织最新预测",
+      "url": "https://news.10jqka.com.cn/20261203/c682500679.shtml",
+      "summary": "世界气象组织预测史上最强厄尔尼诺",
+      "source": "同花顺"
+    },
+    {
+      "title": "中国外交部：习近平出席APEC会议取得圆满成功",
+      "url": "https://www.kuzaobao.com/news/china/202612/0386656.html",
+      "summary": "外交部称习近平出席APEC取得圆满成功",
+      "source": "联合早报"
     }
   ],
   "interest": [
     {
-      "title": "蔚来三季度经营亏损环比扩大，原材料涨价推高单车成本",
-      "url": "https://www.caixin.com/2026-12-02/102511032.html",
-      "summary": "蔚来三季度亏损扩大，成本压力上升。",
+      "title": "挪用巨额支付备付金 餐饮SaaS巨头“哗啦啦”实控人夫妇获刑",
+      "url": "https://wenews.caixin.com/2026-12-02/102511115.html",
+      "summary": "哗啦啦实控人夫妇挪用备付金获刑",
       "source": "财新"
     },
     {
-      "title": "北京CBD烂尾楼争夺战：信达与亚洲PE巨头被索赔66亿元",
-      "url": "https://wenews.caixin.com/2026-12-02/102510693.html",
-      "summary": "北京CBD烂尾楼引发66亿索赔纠纷。",
+      "title": "主要股指缩量回调 全市超3500只个股上涨",
+      "url": "https://cxdata.caixin.com/AandH/?id=158e3d909bd2453fad42b546a84e47b4",
+      "summary": "股指缩量回调但超3500股上涨",
       "source": "财新"
     },
     {
-      "title": "巴菲特去世，享年96岁",
-      "url": "https://finance.eastmoney.com/a/202612023944645762.html",
-      "summary": "投资传奇巴菲特去世，享年96岁。",
-      "source": "东方财富"
+      "title": "股票ETF两月吸金近7900亿 稳市资金加码科技成长",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-03/doc-inkaunsv2489954.shtml",
+      "summary": "股票ETF两月吸金近7900亿加码科技",
+      "source": "新浪"
     },
     {
-      "title": "富时中国A50指数重大调整，兆易创新等股被剔除",
-      "url": "https://t.10jqka.com.cn/pid_737556309.shtml",
-      "summary": "富时A50指数调整，多股被剔除。",
+      "title": "券商12月金股增配电子、非银行业",
+      "url": "https://finance.eastmoney.com/a/202612033946031866.html",
+      "summary": "券商12月金股增配电子与非银",
+      "source": "东财"
+    },
+    {
+      "title": "延长交易时间 港交所要放大招了",
+      "url": "https://wallstreetcn.com/articles/3787284",
+      "summary": "港交所拟延长交易时间提升流动性",
+      "source": "华尔街见闻"
+    },
+    {
+      "title": "高盛：十年期美债收益率重回5%上方 对本轮AI反弹保持谨慎",
+      "url": "https://wallstreetcn.com/articles/3787251",
+      "summary": "高盛称美债收益率破5%对AI反弹谨慎",
+      "source": "华尔街见闻"
+    },
+    {
+      "title": "比特币暴跌11%带崩加密货币板块 黄金再上3700美元",
+      "url": "https://wallstreetcn.com/articles/3787263",
+      "summary": "比特币暴跌11% 黄金站上3700美元",
+      "source": "华尔街见闻"
+    },
+    {
+      "title": "闪迪CEO：NAND现货价下跌不代表需求 数据中心才是真正买家",
+      "url": "https://wallstreetcn.com/articles/3787275",
+      "summary": "闪迪CEO称数据中心是NAND真正买家",
+      "source": "华尔街见闻"
+    },
+    {
+      "title": "两只昔日10倍股双双20CM涨停 化工板块全线上涨",
+      "url": "https://news.10jqka.com.cn/20261203/c682494934.shtml",
+      "summary": "化工板块全线上涨 两只10倍股涨停",
       "source": "同花顺"
     },
     {
-      "title": "美国11月ADP就业增长7.6万人低于预期，10月数据大幅下修",
-      "url": "https://t.10jqka.com.cn/pid_737571532.shtml",
-      "summary": "美ADP就业不及预期，前值下修。",
+      "title": "百万手封涨停 新央企入主 抗量子密码概念火了",
+      "url": "https://news.10jqka.com.cn/20261203/c682496778.shtml",
+      "summary": "抗量子密码概念火爆 新央企入主涨停",
       "source": "同花顺"
     },
     {
-      "title": "花旗预计美联储明年1月加息，此前预测2027年不会加息",
-      "url": "https://news.10jqka.com.cn/20261202/c682472150.shtml",
-      "summary": "花旗转向预测美联储明年1月加息。",
+      "title": "万亿级别利好 900亿龙头直冲20CM涨停",
+      "url": "https://news.10jqka.com.cn/20261203/c682497153.shtml",
+      "summary": "万亿级利好催化900亿龙头涨停",
       "source": "同花顺"
     },
     {
-      "title": "连续三天成交额超400亿元，中韩半导体ETF持续放量",
-      "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-02/doc-inkauacf0867612.shtml",
-      "summary": "中韩半导体ETF成交额连续破400亿。",
+      "title": "ETF风向标来了 半导体方向吸金",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-03/doc-inkavqei2324192.shtml",
+      "summary": "ETF资金流向显示半导体吸金",
       "source": "新浪"
     },
     {
-      "title": "乘风华为概念，金融科技多股封板",
-      "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-02/doc-inkatvve9390356.shtml",
-      "summary": "华为概念带动金融科技股涨停潮。",
+      "title": "市场缩量震荡整理 化工板块爆发领涨两市",
+      "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-03/doc-inkavyui0382867.shtml",
+      "summary": "市场缩量震荡 化工板块领涨",
       "source": "新浪"
     },
     {
-      "title": "SpaceX联手英伟达，太空算力热度飙升",
-      "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-02/doc-inkatvvc2609886.shtml",
-      "summary": "SpaceX与英伟达合作推升太空算力热度。",
-      "source": "新浪"
+      "title": "杭州锦江集团被立案调查",
+      "url": "https://finance.eastmoney.com/a/202612023945679253.html",
+      "summary": "杭州锦江集团被立案调查",
+      "source": "东财"
     },
     {
-      "title": "对冲基金仓位降至极低水平，AI交易反而不拥挤了？",
-      "url": "https://wallstreetcn.com/articles/3787194",
-      "summary": "对冲基金仓位极低，AI交易不再拥挤。",
+      "title": "市盈率崩了30%后 法兴认为美股史诗级杀估值接近尾声",
+      "url": "https://wallstreetcn.com/articles/3787268",
+      "summary": "法兴称美股杀估值接近尾声",
       "source": "华尔街见闻"
-    },
-    {
-      "title": "美联储先加息再降息、AI资本开支收缩：机构列出2027年十大冷门交易",
-      "url": "https://wallstreetcn.com/articles/3787200",
-      "summary": "机构预测2027年十大冷门交易。",
-      "source": "华尔街见闻"
-    },
-    {
-      "title": "美财政部明年或发行万亿美元短债，华尔街警告供需失衡将推高融资成本",
-      "url": "https://wallstreetcn.com/articles/3787219",
-      "summary": "美短债发行或超万亿，融资成本恐上升。",
-      "source": "华尔街见闻"
-    },
-    {
-      "title": "Meta拟签数百亿美元AI芯片租约，外部算力成为AI投入新路径",
-      "url": "https://wallstreetcn.com/articles/3787220",
-      "summary": "Meta拟签数百亿美元AI芯片租约。",
-      "source": "华尔街见闻"
-    },
-    {
-      "title": "欧央行管委Kocher：通胀降温不改前景，仍有必要进一步加息",
-      "url": "https://wallstreetcn.com/articles/3787210",
-      "summary": "欧央行官员称仍有必要进一步加息。",
-      "source": "华尔街见闻"
-    },
-    {
-      "title": "万科迎来改革发展转机：去年完成超18万套房子交付",
-      "url": "http://finance.sina.com.cn/research/dichan007/yw/2025-04-02/doc-inertrws5580828.shtml",
-      "summary": "万科完成超18万套交付，迎转机。",
-      "source": "新浪"
     }
   ],
   "sources": {
@@ -192,73 +192,73 @@
       "count": 10,
       "articles": [
         {
-          "title": "贾康：AI冲击就业已是事实 要落实就业优先政策",
-          "url": "https://www.caixin.com/2026-12-02/102511016.html",
-          "published": "Wed, 02 Dec 2026 23:14:32 +0800",
-          "summary": "财政部财政科学研究所原所长贾康指出，就业和消费关系的落脚点是“惠民生”",
+          "title": "曾主政海南、湖南 63岁中央委员沈晓明落马",
+          "url": "https://china.caixin.com/2026-12-02/102511084.html",
+          "published": "Thu, 03 Dec 2026 17:37:09 +0800",
+          "summary": "医学博士出身，曾赴美从事博士后研究，学医从医26年，从政20年",
           "source": "财新"
         },
         {
-          "title": "蔚来三季度经营亏损环比扩大 原材料涨价推高单车成本",
-          "url": "https://www.caixin.com/2026-12-02/102511032.html",
-          "published": "Wed, 02 Dec 2026 23:14:32 +0800",
-          "summary": "三季度蔚来录得利息及投资收益10.48亿元，其中约8.4亿元来自对长鑫科技的投资",
-          "source": "财新"
-        },
-        {
-          "title": "巴菲特书单：时间让财富复利，阅读让思想复利｜带着问题去读书",
-          "url": "https://mini.caixin.com/2026-12-02/102510892.html",
-          "published": "Wed, 02 Dec 2026 23:14:32 +0800",
-          "summary": "“我现在想给出的建议是：阅读所有眼前你能阅读的一切。然后，从很小的时候就开始这样做。”——2005年4月30日伯克希尔股东大会",
-          "source": "财新"
-        },
-        {
-          "title": "美国华尔街和政商界领袖缅怀巴菲特：我们失去了一位传奇人物",
-          "url": "https://international.caixin.com/2026-12-02/102510917.html",
-          "published": "Wed, 02 Dec 2026 23:14:32 +0800",
-          "summary": "摩根大通CEO杰米·戴蒙表示，巴菲特教会人们商业伦理、企业文化、人性与哲学，为美国商界树立了亟需的价值准则",
-          "source": "财新"
-        },
-        {
-          "title": "黄仁勋缺席华盛顿GTC 英伟达宣布聚焦美国本土制造与太空算力合作",
-          "url": "https://www.caixin.com/2026-12-02/102511043.html",
-          "published": "Wed, 02 Dec 2026 23:14:32 +0800",
-          "summary": "英伟达称，2026年美国AI基础设施投资已达6000亿美元",
-          "source": "财新"
-        },
-        {
-          "title": "爱沙尼亚全面关闭对俄边境 俄称将采取“必要措施”进行报复",
-          "url": "https://www.caixin.com/2026-12-02/102511081.html",
-          "published": "Wed, 02 Dec 2026 23:09:31 +0800",
-          "summary": "推荐：黄仁勋缺席华盛顿GTC 英伟达宣布聚焦美国本土制造与太空算力合作；广电总局推进微短剧治理 落实“凡播必审”“全量人审”",
-          "source": "财新"
-        },
-        {
-          "title": "美通过法案要求数据中心承担新增电力成本",
-          "url": "https://www.caixin.com/2026-12-02/102511056.html",
-          "published": "Wed, 02 Dec 2026 23:09:31 +0800",
-          "summary": "数据中心应承担自身用电需求所产生的电力服务和基础设施成本，避免相关费用转嫁给居民及其他电力用户",
-          "source": "财新"
-        },
-        {
-          "title": "【我闻】北京CBD烂尾楼争夺战 信达与亚洲PE巨头被索赔66亿元",
-          "url": "https://wenews.caixin.com/2026-12-02/102510693.html",
-          "published": "Wed, 02 Dec 2026 23:09:31 +0800",
-          "summary": "底层物业估值数十亿元，49%的股权却以不足百万美元易手，一场跨境不良资产处置纠纷由此展开",
-          "source": "财新"
-        },
-        {
-          "title": "人事观察｜内蒙古党委换届 64岁王伟中当选书记",
-          "url": "https://china.caixin.com/2026-12-02/102510951.html",
-          "published": "Wed, 02 Dec 2026 23:09:31 +0800",
-          "summary": "交流干部唐毅、本土干部苏和，由内蒙古政府副主席跻身内蒙古党委常委，旋即分任党委政法委书记、党委秘书长",
+          "title": "【我闻】挪用巨额支付备付金 餐饮SaaS巨头“哗啦啦”实控人夫妇获刑",
+          "url": "https://wenews.caixin.com/2026-12-02/102511115.html",
+          "published": "Thu, 03 Dec 2026 17:36:02 +0800",
+          "summary": "哗啦啦只是SaaS系统服务商，7000亿元年交易流水的资金结算通过同一实控人的老牌第三方支付机构爱农驿站之手",
           "source": "财新"
         },
         {
           "title": "新央企中国特种化工集团成立",
           "url": "https://www.caixin.com/2026-12-02/102511021.html",
-          "published": "Wed, 02 Dec 2026 23:08:31 +0800",
+          "published": "Thu, 03 Dec 2026 17:36:02 +0800",
           "summary": "新央企或主要从化学、化工、防务、航天等领域的央企剥离出相关业务单元新设而成",
+          "source": "财新"
+        },
+        {
+          "title": "【地缘图志】美国新法案扩大光刻机限制遭荷兰反对；美国人口下降如何影响金融市场",
+          "url": "https://cxdata.caixin.com/GeoFinAtlas/?id=a499945c066340f2a9f32323c0381ee3",
+          "published": "Thu, 03 Dec 2026 16:03:24 +0800",
+          "summary": "列表摘要：",
+          "source": "财新"
+        },
+        {
+          "title": "【大盘脉搏】主要股指缩量回调 全市超3500只个股上涨",
+          "url": "https://cxdata.caixin.com/AandH/?id=158e3d909bd2453fad42b546a84e47b4",
+          "published": "Thu, 03 Dec 2026 15:46:08 +0800",
+          "summary": "列表摘要：",
+          "source": "财新"
+        },
+        {
+          "title": "图集｜财新艺术空间推出系列活动 关注多元文化打破艺术壁垒",
+          "url": "https://photos.caixin.com/2026-12-02/102511091.html",
+          "published": "Wed, 02 Dec 2026 22:03:19 +0800",
+          "summary": "财新艺术空间是以“打破边界、共生共感”为核心理念所构建的集艺术展览、交流分享、创作实践于一体的文化场域。空间总面积约120平方米，由国际知名建筑设计师及策展人操刀，融合极简主义与自然元素，采用灵活的模块化布局，满足多种使用需求。 2026年11月，空间推出“财新视界”展览，展出财新摄影记者所拍摄“虽然年少”“当你老了”两个系列专题，内容涵盖青少年成长与老年人生活状态，共同构成对社会人群年龄两端生态的观察。 财新艺术空间自开放以来，推出多项涉及艺术、AI、健康及公共教育的活动，打破艺术与大众之间的壁垒，也为新锐创作者提供了舞台。  2026年12月2日，北京，财新艺术空间展出“虽然年少”“当…",
+          "source": "财新"
+        },
+        {
+          "title": "【数据深阅读】路虎纠纷与比亚迪的全球版图",
+          "url": "https://deepview.caixin.com/event/EVENT.000000523.html",
+          "published": "Thu, 03 Dec 2026 11:45:39 +0800",
+          "summary": "列表摘要：",
+          "source": "财新"
+        },
+        {
+          "title": "14年敛财1.44亿元 蒙古族女高官王莉霞一审被判无期",
+          "url": "https://china.caixin.com/2026-12-02/102511037.html",
+          "published": "Thu, 03 Dec 2026 09:35:23 +0800",
+          "summary": "王莉霞曾被指严重背离“两个维护”，落实中共中央决策部署阳奉阴违、自行其是，贪慕虚荣、追求享乐等",
+          "source": "财新"
+        },
+        {
+          "title": "火线评论｜从“巴菲特老了”到“巴菲特走了”",
+          "url": "https://opinion.caixin.com/2026-12-02/102510986.html",
+          "published": "Thu, 03 Dec 2026 10:15:22 +0800",
+          "summary": "没人可以预测未来的资本市场，就像没人可以预测跳动的K线，但是，大家都希望有一个健康、透明、公平和干净的资本市场；哪怕是亏钱了，也希望亏得明明白白",
+          "source": "财新"
+        },
+        {
+          "title": "图集｜黄仁勋结束近12小时闭门质询 就个人生活致歉否认泄密",
+          "url": "https://photos.caixin.com/2026-12-02/102511063.html",
+          "published": "Wed, 02 Dec 2026 18:50:05 +0800",
+          "summary": "【财新网】当地时间2026年12月1日，英伟达（NVIDIA）首席执行官黄仁勋抵达华盛顿国会山，接受众议院相关委员会逾11小时的闭门宣誓问询。 美国多家媒体披露了他为听证会准备的书面开场声明。黄仁勋在声明中首次公开回应与新加坡AI企业Megaspeed前高管Alice Huang的婚外情，否认向对方泄露过任何敏感或机密信息，并坚称公司严格遵守美国出口管制法规。 黄仁勋在声明中就个人生活错误向家人及公司致歉。他表示自己对妻子不忠，伤害了家人，也给英伟达带来了动荡，“辜负了英伟达对每个人的期望标准”，对此承担全部责任并深表歉意。 在备受关注的芯片流向与出口合规问题上，黄仁勋重申英伟达已遵守所有适用…",
           "source": "财新"
         }
       ]
@@ -268,6 +268,62 @@
       "name_cn": "雪球",
       "count": 10,
       "articles": [
+        {
+          "title": "红利低波100指数2026年样本调整方案分析",
+          "url": "http://www.xueqiu.com/6828304753/419628579",
+          "published": "Thu, 03 Dec 2026 09:38:00 GMT",
+          "summary": "",
+          "source": "雪球"
+        },
+        {
+          "title": "随想402 美股交易结构的调整",
+          "url": "http://www.xueqiu.com/1438190065/419630202",
+          "published": "Thu, 03 Dec 2026 09:37:54 GMT",
+          "summary": "",
+          "source": "雪球"
+        },
+        {
+          "title": "内外宏观显著波动，黄金＞铜资产震荡为主",
+          "url": "http://www.xueqiu.com/1881623904/419670297",
+          "published": "Thu, 03 Dec 2026 09:37:50 GMT",
+          "summary": "",
+          "source": "雪球"
+        },
+        {
+          "title": "黄金五十年四次大崩盘复盘：当美联储按下同一个按钮",
+          "url": "http://www.xueqiu.com/5798578993/419644278",
+          "published": "Thu, 03 Dec 2026 09:37:46 GMT",
+          "summary": "",
+          "source": "雪球"
+        },
+        {
+          "title": "6万倍的复利答卷：重温巴菲特的9条原则（12.3）",
+          "url": "http://www.xueqiu.com/9391624441/419653790",
+          "published": "Thu, 03 Dec 2026 09:37:42 GMT",
+          "summary": "",
+          "source": "雪球"
+        },
+        {
+          "title": "存储开始分化，明后年还缺什么？",
+          "url": "http://www.xueqiu.com/5332385101/419627705",
+          "published": "Thu, 03 Dec 2026 09:37:37 GMT",
+          "summary": "",
+          "source": "雪球"
+        },
+        {
+          "title": "巴菲特享年96岁，希望他给你带来的不是一天的纪念，而是一生的改变",
+          "url": "http://www.xueqiu.com/1643044849/419643110",
+          "published": "Thu, 03 Dec 2026 09:37:31 GMT",
+          "summary": "",
+          "source": "雪球"
+        },
+        {
+          "title": "港股的“便宜”，是一个状态；“回归”，需要的是盈利增长和资金意愿，",
+          "url": "http://www.xueqiu.com/2340719306/419619784",
+          "published": "Thu, 03 Dec 2026 09:37:26 GMT",
+          "summary": "",
+          "source": "雪球"
+        },
         {
           "title": "那个教我们“买股票就是买公司”的人，走了",
           "url": "http://xueqiu.com/1565084460/419455266",
@@ -281,62 +337,6 @@
           "published": "Wed, 02 Dec 2026 10:00:47 GMT",
           "summary": "",
           "source": "雪球"
-        },
-        {
-          "title": "红利全家桶——等仓持有15只红利类基金，我到底买了什么？",
-          "url": "http://www.xueqiu.com/7734995747/419486470",
-          "published": "Wed, 02 Dec 2026 10:00:40 GMT",
-          "summary": "",
-          "source": "雪球"
-        },
-        {
-          "title": "从英伟达GTC与Cerebras联手谈谈算力生态扩张",
-          "url": "http://www.xueqiu.com/5332385101/419464926",
-          "published": "Wed, 02 Dec 2026 10:00:33 GMT",
-          "summary": "",
-          "source": "雪球"
-        },
-        {
-          "title": "我对投资底层逻辑的一些理解",
-          "url": "http://www.xueqiu.com/5385800475/419492211",
-          "published": "Wed, 02 Dec 2026 10:00:26 GMT",
-          "summary": "",
-          "source": "雪球"
-        },
-        {
-          "title": "市场底为什么总是滞后政策底？",
-          "url": "http://www.xueqiu.com/1843761023/419450165",
-          "published": "Wed, 02 Dec 2026 10:00:17 GMT",
-          "summary": "",
-          "source": "雪球"
-        },
-        {
-          "title": "那一格——银行为什么看起来像一只不会回来的股票",
-          "url": "http://www.xueqiu.com/7297620365/419456538",
-          "published": "Wed, 02 Dec 2026 10:00:10 GMT",
-          "summary": "",
-          "source": "雪球"
-        },
-        {
-          "title": "怎么看现在的证保？",
-          "url": "http://www.xueqiu.com/1062170191/419419427",
-          "published": "Wed, 02 Dec 2026 10:00:04 GMT",
-          "summary": "",
-          "source": "雪球"
-        },
-        {
-          "title": "红利低波指数2026年样本调整方案分析",
-          "url": "http://www.xueqiu.com/6828304753/419299182",
-          "published": "Tue, 01 Dec 2026 10:07:45 GMT",
-          "summary": "",
-          "source": "雪球"
-        },
-        {
-          "title": "随想400 反弹有效，行情凌厉",
-          "url": "http://www.xueqiu.com/1438190065/419307198",
-          "published": "Tue, 01 Dec 2026 10:07:35 GMT",
-          "summary": "",
-          "source": "雪球"
         }
       ]
     },
@@ -346,73 +346,73 @@
       "count": 10,
       "articles": [
         {
-          "title": "3最新宣布！A50重大调整！兆易创新、天孚通信、胜宏科技等股被剔除A50指数即将迎来重大调整。       　　今日（2日）盘后，富时罗素（FTSE Russell）宣布对富时中国指数系列的审核变更：对富时中国50指数、富重要指数大调整！券商中国昨天 20:11",
-          "url": "https://t.10jqka.com.cn/pid_737556309.shtml",
-          "published": "2026-12-02",
-          "summary": "3最新宣布！A50重大调整！兆易创新、天孚通信、胜宏科技等股被剔除A50指数即将迎来重大调整。       　　今日（2日）盘后，富时罗素（FTSE Russell）宣布对富时中国指数系列的审核变更：对富时中国50指数、富重要指数大调整！券商中国昨天 20:11",
+          "title": "1AI的“达摩克利斯之剑”高悬，加密体系转向后量子密码刻不容缓？“别忽视这件事，也别低估它。” 　　北京时间12月3日，Cloudflare联合创始人兼CEO马修·普林斯（Matthew Prince）在X上转发一份科技后量子密码火了！华尔街见闻1小时前",
+          "url": "https://t.10jqka.com.cn/pid_738195886.shtml",
+          "published": "2026-12-03",
+          "summary": "1AI的“达摩克利斯之剑”高悬，加密体系转向后量子密码刻不容缓？“别忽视这件事，也别低估它。” 　　北京时间12月3日，Cloudflare联合创始人兼CEO马修·普林斯（Matthew Prince）在X上转发一份科技后量子密码火了！华尔街见闻1小时前",
           "source": "同花顺"
         },
         {
-          "title": "美国11月ADP就业人数增长7.6万人低于预期，10月数据大幅下修华尔街见闻昨天 21:42",
-          "url": "https://t.10jqka.com.cn/pid_737571532.shtml",
-          "published": "2026-12-02",
-          "summary": "美国11月ADP就业人数增长7.6万人低于预期，10月数据大幅下修华尔街见闻昨天 21:42",
+          "title": "Anthropic密码学论文引发震荡！比特币跌破57000美元，马斯克：你的比特币暂时安全财闻3小时前",
+          "url": "https://news.10jqka.com.cn/20261203/c682499423.shtml",
+          "published": "2026-12-03",
+          "summary": "Anthropic密码学论文引发震荡！比特币跌破57000美元，马斯克：你的比特币暂时安全财闻3小时前",
           "source": "同花顺"
         },
         {
-          "title": "花旗预计美联储明年1月加息，此前预测2027年不会加息财闻昨天 20:26",
-          "url": "https://news.10jqka.com.cn/20261202/c682472150.shtml",
-          "published": "2026-12-02",
-          "summary": "花旗预计美联储明年1月加息，此前预测2027年不会加息财闻昨天 20:26",
+          "title": "闪迪CEO：NAND现货价下跌不代表需求，大客户不走现货、数据中心才是真正买家华尔街见闻1小时前",
+          "url": "https://t.10jqka.com.cn/pid_738197940.shtml",
+          "published": "2026-12-03",
+          "summary": "闪迪CEO：NAND现货价下跌不代表需求，大客户不走现货、数据中心才是真正买家华尔街见闻1小时前",
           "source": "同花顺"
         },
         {
-          "title": "加码科创！“国家队”，动向曝光！资金进场提速券商中国昨天 16:50",
-          "url": "https://t.10jqka.com.cn/pid_737518600.shtml",
-          "published": "2026-12-02",
-          "summary": "加码科创！“国家队”，动向曝光！资金进场提速券商中国昨天 16:50",
+          "title": "野村眼中未来两年的中国AI：云投资仍然不足、国产替代加速，光通信走向分化华尔街见闻2小时前",
+          "url": "https://t.10jqka.com.cn/pid_738160355.shtml",
+          "published": "2026-12-03",
+          "summary": "野村眼中未来两年的中国AI：云投资仍然不足、国产替代加速，光通信走向分化华尔街见闻2小时前",
           "source": "同花顺"
         },
         {
-          "title": "AI先于量子“摧毁”密码学，区块链“根基不再”？华尔街见闻昨天 18:20",
-          "url": "https://t.10jqka.com.cn/pid_737536136.shtml",
-          "published": "2026-12-02",
-          "summary": "AI先于量子“摧毁”密码学，区块链“根基不再”？华尔街见闻昨天 18:20",
+          "title": "“史上最强厄尔尼诺”来了！世界气象组织最新预测财闻2小时前",
+          "url": "https://news.10jqka.com.cn/20261203/c682500679.shtml",
+          "published": "2026-12-03",
+          "summary": "“史上最强厄尔尼诺”来了！世界气象组织最新预测财闻2小时前",
           "source": "同花顺"
         },
         {
-          "title": "马斯克谈超级智能：数字智能终将远超人类，但人类仍是文明的“兜底”华尔街见闻昨天 18:47",
-          "url": "https://t.10jqka.com.cn/pid_737540498.shtml",
-          "published": "2026-12-02",
-          "summary": "马斯克谈超级智能：数字智能终将远超人类，但人类仍是文明的“兜底”华尔街见闻昨天 18:47",
+          "title": "高盛：十年期美债收益率重回5%上方，对本轮AI反弹保持谨慎华尔街见闻6小时前",
+          "url": "https://t.10jqka.com.cn/pid_737894132.shtml",
+          "published": "2026-12-03",
+          "summary": "高盛：十年期美债收益率重回5%上方，对本轮AI反弹保持谨慎华尔街见闻6小时前",
           "source": "同花顺"
         },
         {
-          "title": "沐曦杨建：国产GPU最终只能活下来三家公司，竞争早已不止于单卡性能华尔街见闻昨天 17:03",
-          "url": "https://t.10jqka.com.cn/pid_737521475.shtml",
-          "published": "2026-12-02",
-          "summary": "沐曦杨建：国产GPU最终只能活下来三家公司，竞争早已不止于单卡性能华尔街见闻昨天 17:03",
+          "title": "亚马逊云技术大会要点：明年AI迎来“生产拐点”，抢占智能体“控制枢纽”，开源模型重返竞争华尔街见闻6小时前",
+          "url": "https://t.10jqka.com.cn/pid_737979287.shtml",
+          "published": "2026-12-03",
+          "summary": "亚马逊云技术大会要点：明年AI迎来“生产拐点”，抢占智能体“控制枢纽”，开源模型重返竞争华尔街见闻6小时前",
           "source": "同花顺"
         },
         {
-          "title": "股神传奇落幕！巴菲特十年布局代际交接，给所有企业留下珍贵范本经理人昨天 09:26",
-          "url": "https://news.10jqka.com.cn/20261202/c682438850.shtml",
-          "published": "2026-12-02",
-          "summary": "股神传奇落幕！巴菲特十年布局代际交接，给所有企业留下珍贵范本经理人昨天 09:26",
+          "title": "两只昔日“10倍股”，双双“20CM”涨停！化工板块全线上涨中国证券报5小时前",
+          "url": "https://news.10jqka.com.cn/20261203/c682494934.shtml",
+          "published": "2026-12-03",
+          "summary": "两只昔日“10倍股”，双双“20CM”涨停！化工板块全线上涨中国证券报5小时前",
           "source": "同花顺"
         },
         {
-          "title": "黄仁勋遭11小时盘问频称“记不清”！美议员严厉批评称配合程度令人失望财闻昨天 13:25",
-          "url": "https://news.10jqka.com.cn/20261202/c682450179.shtml",
-          "published": "2026-12-02",
-          "summary": "黄仁勋遭11小时盘问频称“记不清”！美议员严厉批评称配合程度令人失望财闻昨天 13:25",
+          "title": "万亿级别利好！900亿龙头直冲20CM涨停21世纪经济报道4小时前",
+          "url": "https://news.10jqka.com.cn/20261203/c682497153.shtml",
+          "published": "2026-12-03",
+          "summary": "万亿级别利好！900亿龙头直冲20CM涨停21世纪经济报道4小时前",
           "source": "同花顺"
         },
         {
-          "title": "百万封单，五连板！DeepSeek重磅官宣，华为算力概念火了证券时报网昨天 11:51",
-          "url": "https://news.10jqka.com.cn/20261202/c682446475.shtml",
-          "published": "2026-12-02",
-          "summary": "百万封单，五连板！DeepSeek重磅官宣，华为算力概念火了证券时报网昨天 11:51",
+          "title": "百万手封涨停，新央企入主！抗量子密码概念火了，这些A股公司有布局证券时报网5小时前",
+          "url": "https://news.10jqka.com.cn/20261203/c682496778.shtml",
+          "published": "2026-12-03",
+          "summary": "百万手封涨停，新央企入主！抗量子密码概念火了，这些A股公司有布局证券时报网5小时前",
           "source": "同花顺"
         }
       ]
@@ -425,70 +425,70 @@
         {
           "title": "企业家之夜2026点赞进行中",
           "url": "https://finance.sina.com.cn/zt_d/26ecoperson/",
-          "published": "2026-12-02",
+          "published": "2026-12-03",
           "summary": "企业家之夜2026点赞进行中",
           "source": "新浪"
         },
         {
           "title": "APEC工商领导人峰会",
           "url": "https://finance.sina.com.cn/zt_d/subject-1793085093/",
-          "published": "2026-12-02",
+          "published": "2026-12-03",
           "summary": "APEC工商领导人峰会",
           "source": "新浪"
         },
         {
-          "title": "连续三天成交额超400亿元！中韩半导体ETF持续放量",
-          "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-02/doc-inkauacf0867612.shtml",
-          "published": "2026-12-02",
-          "summary": "连续三天成交额超400亿元！中韩半导体ETF持续放量",
+          "title": "【12.3 ETF综述】网安强者恒强，生物科技爆发！小盘风格延续，增强再获加仓！",
+          "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-03/doc-inkavyuc2268289.shtml",
+          "published": "2026-12-03",
+          "summary": "【12.3 ETF综述】网安强者恒强，生物科技爆发！小盘风格延续，增强再获加仓！",
           "source": "新浪"
         },
         {
-          "title": "乘风华为概念，金融科技多股封板！先进数通20CM涨停，金融科技ETF华宝（159851）标的指数反包超3%",
-          "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-02/doc-inkatvve9390356.shtml",
-          "published": "2026-12-02",
-          "summary": "乘风华为概念，金融科技多股封板！先进数通20CM涨停，金融科技ETF华宝（159851）标的指数反包超3%",
+          "title": "市场缩量震荡整理，化工板块爆发领涨两市，量子科技网络安全题材共振| 华宝基金3A日报（2026.12.3）",
+          "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-03/doc-inkavyui0382867.shtml",
+          "published": "2026-12-03",
+          "summary": "市场缩量震荡整理，化工板块爆发领涨两市，量子科技网络安全题材共振| 华宝基金3A日报（2026.12.3）",
           "source": "新浪"
         },
         {
-          "title": "Anthropic密码学突破！网络安全概念走强，格尔软件等4股涨停！软件开发ETF华宝（159036）跟踪指数上探4.7%",
-          "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-02/doc-inkatvvi0962993.shtml",
-          "published": "2026-12-02",
-          "summary": "Anthropic密码学突破！网络安全概念走强，格尔软件等4股涨停！软件开发ETF华宝（159036）跟踪指数上探4.7%",
+          "title": "质量主动ETF华夏（581030）交投活跃 首批主动ETF里的唯一“质量”样本",
+          "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-03/doc-inkavunh9022200.shtml",
+          "published": "2026-12-03",
+          "summary": "质量主动ETF华夏（581030）交投活跃 首批主动ETF里的唯一“质量”样本",
           "source": "新浪"
         },
         {
-          "title": "三大指数集体收红！网络安全概念走强，软件开发ETF华宝标的指数上探4.74%！军工板块全天活跃",
-          "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-02/doc-inkatvvi0961693.shtml",
-          "published": "2026-12-02",
-          "summary": "三大指数集体收红！网络安全概念走强，软件开发ETF华宝标的指数上探4.74%！军工板块全天活跃",
+          "title": "ETF风向标来了！半导体方向“吸金”",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-03/doc-inkavqei2324192.shtml",
+          "published": "2026-12-03",
+          "summary": "ETF风向标来了！半导体方向“吸金”",
           "source": "新浪"
         },
         {
-          "title": "SpaceX联手英伟达，太空算力热度飙升！华为昇腾引爆，华丰科技再涨16%！军工ETF（512810）标的指数上探3%",
-          "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-02/doc-inkatvvc2609886.shtml",
-          "published": "2026-12-02",
-          "summary": "SpaceX联手英伟达，太空算力热度飙升！华为昇腾引爆，华丰科技再涨16%！军工ETF（512810）标的指数上探3%",
+          "title": "股票ETF两月吸金近7900亿 稳市资金加码科技成长",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-03/doc-inkaunsv2489954.shtml",
+          "published": "2026-12-03",
+          "summary": "股票ETF两月吸金近7900亿 稳市资金加码科技成长",
           "source": "新浪"
         },
         {
           "title": "华南城将被清盘！第三大股东腾讯23亿投资打水漂",
           "url": "http://finance.sina.com.cn/research/dichan007/yw/2025-08-12/doc-infktfvz8814540.shtml",
-          "published": "2026-12-02",
+          "published": "2026-12-03",
           "summary": "华南城将被清盘！第三大股东腾讯23亿投资打水漂",
           "source": "新浪"
         },
         {
           "title": "民营房企重返土拍市场 谁在加大力度拿地？",
           "url": "http://finance.sina.com.cn/research/dichan007/yw/2025-06-10/doc-inezqwaa3375791.shtml",
-          "published": "2026-12-02",
+          "published": "2026-12-03",
           "summary": "民营房企重返土拍市场 谁在加大力度拿地？",
           "source": "新浪"
         },
         {
           "title": "万科迎来改革发展转机：去年完成超18万套房子交付，今年一季度公开债已兑付",
           "url": "http://finance.sina.com.cn/research/dichan007/yw/2025-04-02/doc-inertrws5580828.shtml",
-          "published": "2026-12-02",
+          "published": "2026-12-03",
           "summary": "万科迎来改革发展转机：去年完成超18万套房子交付，今年一季度公开债已兑付",
           "source": "新浪"
         }
@@ -502,71 +502,71 @@
         {
           "title": "纳斯达克综合指数",
           "url": "http://quote.eastmoney.com/unify/r/100.NDX",
-          "published": "2026-12-02",
+          "published": "2026-12-03",
           "summary": "纳斯达克综合指数",
           "source": "东财"
         },
         {
           "title": "浦发邀您共赴三十载上马之约",
           "url": "http://same.eastmoney.com/c?z=eastmoney&la=0&si=1&ci=9&cg=3&c=9&or=5617&l=18731&bg=18733&b=21519&u=https%3A%2F%2Fmp.weixin.qq.com%2Fs%2Fq5PlSMkM_rMKnlKSc4Kb1w",
-          "published": "2026-12-02",
+          "published": "2026-12-03",
           "summary": "浦发邀您共赴三十载上马之约",
           "source": "东财"
         },
         {
-          "title": "5连板牛股紧急澄清昇腾概念",
-          "url": "https://finance.eastmoney.com/a/202612023944761463.html",
-          "published": "2026-12-02",
-          "summary": "5连板牛股紧急澄清昇腾概念",
+          "title": "杭州锦江集团被立案调查",
+          "url": "https://finance.eastmoney.com/a/202612023945679253.html",
+          "published": "2026-12-03",
+          "summary": "杭州锦江集团被立案调查",
           "source": "东财"
         },
         {
-          "title": "被炒SOFC概念 先导基电3连板",
-          "url": "https://finance.eastmoney.com/a/202612013944493270.html",
-          "published": "2026-12-02",
-          "summary": "被炒SOFC概念 先导基电3连板",
+          "title": "4天3板智明达紧急提示",
+          "url": "https://finance.eastmoney.com/a/202612023945700672.html",
+          "published": "2026-12-03",
+          "summary": "4天3板智明达紧急提示",
           "source": "东财"
         },
         {
-          "title": "特朗普：美国已无意与伊朗达成协议",
-          "url": "https://finance.eastmoney.com/a/202612023944881413.html",
-          "published": "2026-12-02",
-          "summary": "特朗普：美国已无意与伊朗达成协议",
+          "title": "英伟达、黄仁勋突传大消息！",
+          "url": "https://finance.eastmoney.com/a/202612033945870150.html",
+          "published": "2026-12-03",
+          "summary": "英伟达、黄仁勋突传大消息！",
           "source": "东财"
         },
         {
-          "title": "VIX恐慌指数直线跳水！特朗普最新发声",
-          "url": "https://finance.eastmoney.com/a/202612023944839890.html",
-          "published": "2026-12-02",
-          "summary": "VIX恐慌指数直线跳水！特朗普最新发声",
+          "title": "英伟达CEO黄仁勋亮相GTC",
+          "url": "https://finance.eastmoney.com/a/202612033945932630.html",
+          "published": "2026-12-03",
+          "summary": "英伟达CEO黄仁勋亮相GTC",
           "source": "东财"
         },
         {
-          "title": "美股收涨 道指日线6连涨",
-          "url": "https://finance.eastmoney.com/a/202612023944620756.html",
-          "published": "2026-12-02",
-          "summary": "美股收涨 道指日线6连涨",
+          "title": "自嘲“消失”两周 呼吁加快AI技术发展",
+          "url": "https://finance.eastmoney.com/a/202612033945817955.html",
+          "published": "2026-12-03",
+          "summary": "自嘲“消失”两周 呼吁加快AI技术发展",
           "source": "东财"
         },
         {
-          "title": "沃伦·巴菲特去世 享年96岁",
-          "url": "https://finance.eastmoney.com/a/202612023944645762.html",
-          "published": "2026-12-02",
-          "summary": "沃伦·巴菲特去世 享年96岁",
+          "title": "新央企来了 中国特种化工集团组建",
+          "url": "https://finance.eastmoney.com/a/202612033945822611.html",
+          "published": "2026-12-03",
+          "summary": "新央企来了 中国特种化工集团组建",
           "source": "东财"
         },
         {
-          "title": "巴菲特96载传奇落幕 留下的不只是伯克希尔",
-          "url": "https://finance.eastmoney.com/a/202612023944881747.html",
-          "published": "2026-12-02",
-          "summary": "巴菲特96载传奇落幕 留下的不只是伯克希尔",
+          "title": "券商12月金股增配电子、非银行业",
+          "url": "https://finance.eastmoney.com/a/202612033946031866.html",
+          "published": "2026-12-03",
+          "summary": "券商12月金股增配电子、非银行业",
           "source": "东财"
         },
         {
-          "title": "巴菲特十大投资箴言",
-          "url": "https://finance.eastmoney.com/a/202612023944897495.html",
-          "published": "2026-12-02",
-          "summary": "巴菲特十大投资箴言",
+          "title": "华为领航 国产算力大势所趋！",
+          "url": "https://finance.eastmoney.com/a/202612033945889737.html",
+          "published": "2026-12-03",
+          "summary": "华为领航 国产算力大势所趋！",
           "source": "东财"
         }
       ]
@@ -579,71 +579,71 @@
         {
           "title": "�����籨APP",
           "url": "https://www.kuzaobao.com/download",
-          "published": "2026-12-02",
+          "published": "2026-12-03",
           "summary": "�����籨APP",
           "source": "联合早报"
         },
         {
           "title": "ÿ�����ż�",
           "url": "https://www.kuzaobao.com/realtime",
-          "published": "2026-12-02",
+          "published": "2026-12-03",
           "summary": "ÿ�����ż�",
           "source": "联合早报"
         },
         {
           "title": "��������",
           "url": "https://www.kuzaobao.com/plus/search.php?kwtype=0&mid=0&q=%C5%ED%B2%A9",
-          "published": "2026-12-02",
+          "published": "2026-12-03",
           "summary": "��������",
           "source": "联合早报"
         },
         {
-          "title": "���ٱƹ�Σ���Ϲ���Ǹ ֣���ģ����ⶨ2028���ѡ����\n̨�����ܾ��С��ź�һ���ط�ѡ�٣�ִ����������������δ����Ը����̨���к��±��У�ȴ����̨���У����г�ϯ�δ�����ǰ����ϯ����10ϯ������Ұ���й��������14ϯ����Ϊ11ϯ������ϯ֣�������ٱƹ�Σ���� ���ѡ��ʧ�������񵳵��ڼ�����������֣�����븱...\n2026-12-02 23:50:19",
-          "url": "https://www.kuzaobao.com/news/china/202612/0286617.html",
-          "published": "2026-12-02",
-          "summary": "���ٱƹ�Σ���Ϲ���Ǹ ֣���ģ����ⶨ2028���ѡ����\n̨�����ܾ��С��ź�һ���ط�ѡ�٣�ִ����������������δ����Ը����̨���к��±��У�ȴ����̨���У����г�ϯ�δ�����ǰ����ϯ����10ϯ������Ұ���й��������14ϯ����Ϊ11ϯ������ϯ֣�������ٱƹ�Σ���� ���ѡ��ʧ�������񵳵��ڼ�����������֣�����븱...\n2026-12-02 23:50:19",
+          "title": "����ʦ����ѧ��������Ȯ�\nλ���й�����ʡ�人�еĻ���ʦ����ѧ��������Ȯ���У�����н�ѧ����ʳ�á�ѧ���������ȳ�����ȫ����ֹЯ��Ȯֻ���롣 �ݼ�Ŀ���ű���������ʦ����ѧ�����������ģ�12��3�գ������������Ͻ�У԰ЯȮ���޹����Ĺ��桷�� �����ԡ��人����Ȯ������������20...\n2026-12-03 16:35:37",
+          "url": "https://www.kuzaobao.com/news/china/202612/0386658.html",
+          "published": "2026-12-03",
+          "summary": "����ʦ����ѧ��������Ȯ�\nλ���й�����ʡ�人�еĻ���ʦ����ѧ��������Ȯ���У�����н�ѧ����ʳ�á�ѧ���������ȳ�����ȫ����ֹЯ��Ȯֻ���롣 �ݼ�Ŀ���ű���������ʦ����ѧ�����������ģ�12��3�գ������������Ͻ�У԰ЯȮ���޹����Ĺ��桷�� �����ԡ��人����Ȯ������������20...\n2026-12-03 16:35:37",
           "source": "联合早报"
         },
         {
-          "title": "�������й�������ͭ���������������� �������ѳ���\n(�����ۺ�Ѷ�������������й������Ĵ���ʱ����ͭ��������������һ���������е������᣻�����а��˹��Ӧ���ѳ��������Ʒ�� ���������ű��������˹ԭ����12��10���ڰ�������й�����Ʒר�������ᣬ����70�������ʱ֪���Ŷ��̼�����������˹��Gis��le Cro?s...\n2026-12-02 23:50:09",
-          "url": "https://www.kuzaobao.com/news/china/202612/0286616.html",
-          "published": "2026-12-02",
-          "summary": "�������й�������ͭ���������������� �������ѳ���\n(�����ۺ�Ѷ�������������й������Ĵ���ʱ����ͭ��������������һ���������е������᣻�����а��˹��Ӧ���ѳ��������Ʒ�� ���������ű��������˹ԭ����12��10���ڰ�������й�����Ʒר�������ᣬ����70�������ʱ֪���Ŷ��̼�����������˹��Gis��le Cro?s...\n2026-12-02 23:50:09",
+          "title": "���ǵϳƽ��Ӵ�������Ͷ�ʹ�ģ\n�й��綯���������̱��ǵ������ģ�12��3�գ����������Ӵ�����������Ͷ�ʣ�����뵱�ع�Ӧ��֮��ĺ����� ��·͸�籨�������ǵ�����������ŵǰ����˾���³����ܲ���������������2�գ����������׶�������˹�����������������������棬˫���ͱ��ǵ�����������...\n2026-12-03 16:35:34",
+          "url": "https://www.kuzaobao.com/news/china/202612/0386657.html",
+          "published": "2026-12-03",
+          "summary": "���ǵϳƽ��Ӵ�������Ͷ�ʹ�ģ\n�й��綯���������̱��ǵ������ģ�12��3�գ����������Ӵ�����������Ͷ�ʣ�����뵱�ع�Ӧ��֮��ĺ����� ��·͸�籨�������ǵ�����������ŵǰ����˾���³����ܲ���������������2�գ����������׶�������˹�����������������������棬˫���ͱ��ǵ�����������...\n2026-12-03 16:35:34",
           "source": "联合早报"
         },
         {
-          "title": "����������������ϰ��ƽ���� ˫���ټ�ǿ���ʽ���\n���й�Ԫ����������12��2�գ��ɷ��������£��ڱ������Ϻ��볯�ʽ������򸾲��𲢾������磬˫�����ἰӦ��ǿ���ʽ����������г��쵼�˼�ǰһ�����������û�̸�������ڶ�����档 �ܷ�ѧ�߷������˴θ߹�����ּ����ʾ�г���ϵ��ů��Ҳ�ͷų����⽻����...\n2026-12-02 22:50:51",
-          "url": "https://www.kuzaobao.com/news/china/202612/0286615.html",
-          "published": "2026-12-02",
-          "summary": "����������������ϰ��ƽ���� ˫���ټ�ǿ���ʽ���\n���й�Ԫ����������12��2�գ��ɷ��������£��ڱ������Ϻ��볯�ʽ������򸾲��𲢾������磬˫�����ἰӦ��ǿ���ʽ����������г��쵼�˼�ǰһ�����������û�̸�������ڶ�����档 �ܷ�ѧ�߷������˴θ߹�����ּ����ʾ�г���ϵ��ů��Ҳ�ͷų����⽻����...\n2026-12-02 22:50:51",
+          "title": "�й��⽻�����������û�ȡ��Բ���ɹ�\n�й��⽻���ƣ������Ͷ�������ǡ�����ίԱ���������û�ȡ��Բ���ɹ��� �й��⽻��������ë�������ģ�12��3�գ��������м��߻ᣬ�ش��йؽ������û������ʡ� ë��˵�������ڼ䣬������������쵼�˽����˳�ʱ������뽻������ͬΪ�г���ϵ�����˶�����ƺ�ս...\n2026-12-03 16:35:30",
+          "url": "https://www.kuzaobao.com/news/china/202612/0386656.html",
+          "published": "2026-12-03",
+          "summary": "�й��⽻�����������û�ȡ��Բ���ɹ�\n�й��⽻���ƣ������Ͷ�������ǡ�����ίԱ���������û�ȡ��Բ���ɹ��� �й��⽻��������ë�������ģ�12��3�գ��������м��߻ᣬ�ش��йؽ������û������ʡ� ë��˵�������ڼ䣬������������쵼�˽����˳�ʱ������뽻������ͬΪ�г���ϵ�����˶�����ƺ�ս...\n2026-12-03 16:35:30",
           "source": "联合早报"
         },
         {
-          "title": "����죺�����ܡ�����������ı��� �й��̾罫��ϴ�ƣ�\n������һ��࿴������߰����ˬ�绹Ҫ���ơ����һ���ɶ���� �й��ٷ����ڶ���12��1�գ�Ҫ��Ӵ�΢�̾��������ȡ����ض����������ƺ���������΢�������Ա��ﲻ���� �й����ҹ���ܾ����ڶ��ٿ�΢�̾�ר�������ƽ��ᣬ��ȷ�Ӱ˸����濪չ�ص����������а�...\n2026-12-02 22:50:34",
-          "url": "https://www.kuzaobao.com/news/china/202612/0286613.html",
-          "published": "2026-12-02",
-          "summary": "����죺�����ܡ�����������ı��� �й��̾罫��ϴ�ƣ�\n������һ��࿴������߰����ˬ�绹Ҫ���ơ����һ���ɶ���� �й��ٷ����ڶ���12��1�գ�Ҫ��Ӵ�΢�̾��������ȡ����ض����������ƺ���������΢�������Ա��ﲻ���� �й����ҹ���ܾ����ڶ��ٿ�΢�̾�ר�������ƽ��ᣬ��ȷ�Ӱ˸����濪չ�ص����������а�...\n2026-12-02 22:50:34",
+          "title": "֣����̾���и���ٿ��������ѡ����ѡ��\n���񵳾ź�һѡ��ʧ��������ϯ֣���ĸ�̾�Լ���������С��и���Դˣ�ǰ�й㶭�³����ٿ��ƣ�������¡�ѡ���񵳾���ѡ���������� ��̨�塶̫�������������ٿ���������12��2�գ����Լ����ֵġ��ٿ�ս���ҡ���˵��֣����Ҫ�����Լ���·�ߡ� ���ƣ�������ѡ...\n2026-12-03 16:35:27",
+          "url": "https://www.kuzaobao.com/news/china/202612/0386655.html",
+          "published": "2026-12-03",
+          "summary": "֣����̾���и���ٿ��������ѡ����ѡ��\n���񵳾ź�һѡ��ʧ��������ϯ֣���ĸ�̾�Լ���������С��и���Դˣ�ǰ�й㶭�³����ٿ��ƣ�������¡�ѡ���񵳾���ѡ���������� ��̨�塶̫�������������ٿ���������12��2�գ����Լ����ֵġ��ٿ�ս���ҡ���˵��֣����Ҫ�����Լ���·�ߡ� ���ƣ�������ѡ...\n2026-12-03 16:35:27",
           "source": "联合早报"
         },
         {
-          "title": "�й��Ƽ���ͷ�ݱ�������Ԥ��ת�������Ƭ\n�������ۺ�Ѷ��֪������¶������������һ�����ƴ�ʩ��в���й���ҵ��չ�˹����ܣ�AI���Ĺؼ�������Դ����Ѷ������Ͱͺ��ֽ������ȿƼ���ͷ����ԭ�����ڲɹ�Ӣΰ�ﾧƬ����������Ĳ���Ԥ�㣬ת���й�������������� ·͸������������Ϣ��ʿ��¶����Ѷԭ����...\n2026-12-02 22:50:29",
-          "url": "https://www.kuzaobao.com/news/china/202612/0286612.html",
-          "published": "2026-12-02",
-          "summary": "�й��Ƽ���ͷ�ݱ�������Ԥ��ת�������Ƭ\n�������ۺ�Ѷ��֪������¶������������һ�����ƴ�ʩ��в���й���ҵ��չ�˹����ܣ�AI���Ĺؼ�������Դ����Ѷ������Ͱͺ��ֽ������ȿƼ���ͷ����ԭ�����ڲɹ�Ӣΰ�ﾧƬ����������Ĳ���Ԥ�㣬ת���й�������������� ·͸������������Ϣ��ʿ��¶����Ѷԭ����...\n2026-12-02 22:50:29",
+          "title": "����Ա��Ϊ���й���׼�չ��� Ӣΰ��ͬ��ؼ�����������������\n������Ա��������12��2�գ��ƣ�Ϊ����ȡ���й���׼2020���漰��ɫ�е������繫˾����˼���չ�������Ƭ��ͷӢΰ����ͬ�ⲻ���ؼ�����ת���������� ��·͸�籨������������Ժ�й������ر�ίԱ����ϯ�����ɶ�˵��Ӣΰ���ܷ��ɹ���̩���ڹ��������̸����¶����...\n2026-12-03 16:35:23",
+          "url": "https://www.kuzaobao.com/news/china/202612/0386654.html",
+          "published": "2026-12-03",
+          "summary": "����Ա��Ϊ���й���׼�չ��� Ӣΰ��ͬ��ؼ�����������������\n������Ա��������12��2�գ��ƣ�Ϊ����ȡ���й���׼2020���漰��ɫ�е������繫˾����˼���չ�������Ƭ��ͷӢΰ����ͬ�ⲻ���ؼ�����ת���������� ��·͸�籨������������Ժ�й������ر�ίԱ����ϯ�����ɶ�˵��Ӣΰ���ܷ��ɹ���̩���ڹ��������̸����¶����...\n2026-12-03 16:35:23",
           "source": "联合早报"
         },
         {
-          "title": "�й���֯��������ս��Ѳ�� �ƻ�Ӧ�ձ���һϵ����Ȩ���ơ�\n�й����ձ��Ĺ�ϵ�������ţ��й���������֯�����ڶ��й�����ؿ���չս��Ѳ���������Ƕ��շ�����һϵ����Ȩ���ƻ�ı�Ҫ��Ӧ���� �й���ž�����ս���ٷ���ý���˺���������12��2�գ����ģ�����ս�����ŷ�������л��ƣ������գ��й������ž�����ս��...\n2026-12-02 19:10:09",
-          "url": "https://www.kuzaobao.com/news/china/202612/0286610.html",
-          "published": "2026-12-02",
-          "summary": "�й���֯��������ս��Ѳ�� �ƻ�Ӧ�ձ���һϵ����Ȩ���ơ�\n�й����ձ��Ĺ�ϵ�������ţ��й���������֯�����ڶ��й�����ؿ���չս��Ѳ���������Ƕ��շ�����һϵ����Ȩ���ƻ�ı�Ҫ��Ӧ���� �й���ž�����ս���ٷ���ý���˺���������12��2�գ����ģ�����ս�����ŷ�������л��ƣ������գ��й������ž�����ս��...\n2026-12-02 19:10:09",
+          "title": "�й�������ƻ��ҵ�ɺ��������ܸ���ˮ������ѹ��\n�й��ٶȷ������ڻ��ҵ������ɱ���˹������ǳ̲��������̬�ı���ƣ����ҵ�ɺ����δ���򽫳��ܸ���ĺ�ˮ������ѹ���� ���й��������ű�������̬�����������ģ�12��3�գ��������ý�崵��ᣬ��������̬���������ϻ�����ѧ�о����Ȱ˼ҵ�λ������ɵġ�2026...\n2026-12-03 14:15:40",
+          "url": "https://www.kuzaobao.com/news/china/202612/0386647.html",
+          "published": "2026-12-03",
+          "summary": "�й�������ƻ��ҵ�ɺ��������ܸ���ˮ������ѹ��\n�й��ٶȷ������ڻ��ҵ������ɱ���˹������ǳ̲��������̬�ı���ƣ����ҵ�ɺ����δ���򽫳��ܸ���ĺ�ˮ������ѹ���� ���й��������ű�������̬�����������ģ�12��3�գ��������ý�崵��ᣬ��������̬���������ϻ�����ѧ�о����Ȱ˼ҵ�λ������ɵġ�2026...\n2026-12-03 14:15:40",
           "source": "联合早报"
         },
         {
-          "title": "�й�A�������� ������Ƭ�ɴ����Ƽ�����ǿ\n�й������������ͷ��ȶ��ʱ��г��������źź��й�A�ɾ������������յľ��Ҳ�������������12��2�գ��������ȣ����а뵼�������ǡ� �������������̣���֤��ָ����0.4%������300ָ���µ�0.2%����֤��ָ����0.55%����ҵ����ָ����1.2%���ƴ�50ָ��������1.9%...\n2026-12-02 18:30:34",
-          "url": "https://www.kuzaobao.com/news/china/202612/0286609.html",
-          "published": "2026-12-02",
-          "summary": "�й�A�������� ������Ƭ�ɴ����Ƽ�����ǿ\n�й������������ͷ��ȶ��ʱ��г��������źź��й�A�ɾ������������յľ��Ҳ�������������12��2�գ��������ȣ����а뵼�������ǡ� �������������̣���֤��ָ����0.4%������300ָ���µ�0.2%����֤��ָ����0.55%����ҵ����ָ����1.2%���ƴ�50ָ��������1.9%...\n2026-12-02 18:30:34",
+          "title": "����Ƶ���μ��麣��չ�й�ս��������Ӧ��ѵ��\n�μӽ����麣��չ���й��վ�����ս������������Ӧ��ѵ���� ���»��籨������������12��2�գ����磬�μӵ�ʮ�����й����ʺ��պ��첩������й��վ���-11BS����-16����-20B������-20A�Լ���һ���б��ݶӣ��ڹ㶫�麣��չ��Ӧ��ѵ���� �˴β�ѵ����չ�վ����ӽ�...\n2026-12-03 14:15:37",
+          "url": "https://www.kuzaobao.com/news/china/202612/0386646.html",
+          "published": "2026-12-03",
+          "summary": "����Ƶ���μ��麣��չ�й�ս��������Ӧ��ѵ��\n�μӽ����麣��չ���й��վ�����ս������������Ӧ��ѵ���� ���»��籨������������12��2�գ����磬�μӵ�ʮ�����й����ʺ��պ��첩������й��վ���-11BS����-16����-20B������-20A�Լ���һ���б��ݶӣ��ڹ㶫�麣��չ��Ӧ��ѵ���� �˴β�ѵ����չ�վ����ӽ�...\n2026-12-03 14:15:37",
           "source": "联合早报"
         }
       ]
@@ -654,73 +654,73 @@
       "count": 10,
       "articles": [
         {
-          "title": "对冲基金仓位降至极低水平，AI交易反而不拥挤了？",
-          "url": "https://wallstreetcn.com/articles/3787194",
+          "title": "野村眼中未来两年的中国AI：云投资仍然不足、国产替代加速、光通信走向分化",
+          "url": "https://wallstreetcn.com/articles/3787260",
           "published": "",
-          "summary": "高盛最新数据显示，全球基本面对冲基金净仓位已跌至历史第1至第3百分位，欧洲和亚洲基金大幅撤出风险敞口。与此同时，被视为拥挤交易的AI板块实际仓位却低于历史第10百分位。随着美国金融条件边际放松、周期股开始跑赢防御股，极端低仓位或为市场情绪反转后的资金回流预留空间。",
+          "summary": "野村预计，中国头部云厂商与三大运营商2027年资本开支将达到1.11万亿元，但AI云投资整体仍显不足。开源大模型突破与国产AI芯片升级有望加速AIDC建设及国产替代。800G/1.6T光模块需求保持增长，但磷化铟衬底、光纤扩产带来供过于求风险。",
           "source": "华尔街见闻头条"
         },
         {
-          "title": "美联储先加息再降息、AI资本开支收缩、日元升向140……机构列出2027年十大冷门交易",
-          "url": "https://wallstreetcn.com/articles/3787200",
+          "title": "德银：DeepSeek在昇腾上推理毛利率或达80%",
+          "url": "https://wallstreetcn.com/articles/3787259",
           "published": "",
-          "summary": "Variant Perception发布2027年十大“冷门交易”预测，警告市场可能低估通胀黏性与经济下行风险。报告认为，明年美联储可能先加息、后降息，AI资本开支面临收缩风险，固定收益有望跑赢股票；与此同时，美日将接近达成“广场协议2.0”，通过联合干预推动日元升向140，英国股市、金矿股及原油则存在逆势上涨机会。",
+          "summary": "德银分析师估算，DeepSeek V4.1 Flash在华为昇腾950DT上运行的推理API毛利率约为80%，但明确指出DeepSeek采购价格可能低于同行，该数字应视为上行基准。高盛预计本土供应商晶圆厂设备份额2028年升至38%，摩根大通预计届时国产芯片将满足中国约80%的AI基础设施需求，但产能瓶颈仍是核心制约。",
           "source": "华尔街见闻头条"
         },
         {
-          "title": "DeepSeek推理验证昇腾950DT：低并发性能逼近竞品，高并发仍有差距",
-          "url": "https://wallstreetcn.com/articles/3787173",
+          "title": "400亿美元大单！马斯克旗下Terafab考虑向ASML采购光刻机",
+          "url": "https://wallstreetcn.com/articles/3787258",
           "published": "",
-          "summary": "DeepSeek将昇腾950DT推理验证推进至真实线上生产环境，单路输出速度已达对照平台的94%，但线上吞吐仍存在明显差距。华泰认为，此次更新为国产算力生产部署提供了公开验证，每卡每小时约118元的收入测算也为经济性评估提供了参照，但高并发效率、单位Token成本及完整训练能力仍待进一步验证。",
+          "summary": "马斯克旗下芯片合资企业Terafab拟在2030年前向ASML采购约100台EUV光刻机，潜在订单高达400亿美元，以推进自建巨型晶圆厂与垂直整合。但面对ASML交付滑点及下一代AI5芯片量产推迟风险，特斯拉正拟引入英特尔代工做“备胎”。",
           "source": "华尔街见闻头条"
         },
         {
-          "title": "市场监管总局：强化重点领域反垄断监管执法，加强算法共谋、“全网最低价”“扼杀式收购”等新型行为研究，规制各类违法违规行为",
-          "url": "https://wallstreetcn.com/articles/3787198",
+          "title": "股神的秘密：巴菲特87%的超额收益不是来自选股",
+          "url": "https://wallstreetcn.com/articles/3787253",
           "published": "",
-          "summary": "“十五五”时期，市场监管总局将强化重点领域反垄断监管执法，严查平台企业垄断、链主企业“以大欺小”、医药领域协同涨价等违法行为，加强对算法共谋、“全网最低价”“扼杀式收购”等新型垄断行为的研究，并完善反垄断法律规则体系，压实企业管理者责任。",
+          "summary": "研究指出，巴菲特大多数的超额收益不靠选股直觉，而是系统性押注“无形价值”与“质量”两大因子，剔除这些因子后，巴菲特剩余的阿尔法收益约为每年0.4%。从可口可乐到苹果，巴菲特的底牌是重仓“经济商誉”。",
           "source": "华尔街见闻头条"
         },
         {
-          "title": "首位破解iPhone的那个黑客：梁文锋这样的人，会是这个时代的英雄",
-          "url": "https://wallstreetcn.com/articles/3787189",
+          "title": "高盛：十年期美债收益率重回5%上方，对本轮AI反弹保持谨慎",
+          "url": "https://wallstreetcn.com/articles/3787251",
           "published": "",
-          "summary": "传奇黑客George Hotz坦言，AI已在编程和GPU内核优化等领域超越自己，且能力跃升远未结束。他警告超级智能可能加剧权力集中，主张通过开源研究和本地算力普及，让更多人掌握AI能力，并特别提及梁文锋，认为坚持开放研究的人可能成为这个时代的英雄。",
+          "summary": "高盛Privorotsky提示，十年期美债收益率重回5%上方，两年期实际利率升至年内新高2.72%，利率脉冲在AI反弹后转为负向，应在局部保持谨慎。他同时认为波动率压缩和系统性买盘仍能支撑反弹延续，年底前技术面偏正面，并未转向看空。",
           "source": "华尔街见闻头条"
         },
         {
-          "title": "巴菲特最赚钱的12笔投资：单笔净赚1万亿",
-          "url": "https://wallstreetcn.com/articles/3787192",
+          "title": "最先看空者依旧悲观！高盛再访香港机构，详解当前“存储多空博弈焦点”",
+          "url": "https://wallstreetcn.com/articles/3787239",
           "published": "",
-          "summary": "巴菲特用61年时间，将伯克希尔从一家濒临倒闭的纺织厂打造成万亿美元商业帝国。回顾其12笔经典投资，从美国运通、可口可乐到比亚迪、苹果，少数关键决策创造了数千亿美元回报。比起追逐风口，他更注重企业的长期竞争优势、定价权与持续现金流，并通过持续再投资实现财富复利。",
+          "summary": "高盛11月底在香港与机构投资者交流后，称存储板块情绪一边倒偏空，多数人想等更好时点或趁反弹卖出，但几乎所有会议都在追问存储厂何时削减资本开支、估值底在哪里。空头的核心论据是现货价已回落、量价将同步下行、价格可能跌70%到80%；多头的反问是需求价格弹性会托住价格、估值已反映悲观情形、接近20%的股东回报率足够补偿。",
           "source": "华尔街见闻头条"
         },
         {
-          "title": "马斯克谈超级智能：数字智能终将远超人类，但人类仍是文明的“兜底”",
-          "url": "https://wallstreetcn.com/articles/3787171",
-          "published": "",
-          "summary": "马斯克在最新采访中系统阐述了关于宇宙、意识与AI的信念。他将旗下业务目标统归为“最大化意识未来的光锥”，认为数字智能总量将远超人类，届时人类虽如“黑猩猩部落”，却仍是文明最稳健的“兜底”。他主张扩大人口、向深空备份人类知识以防文明倒退，并期盼与亲人类数字智能共同走向星辰。",
+          "title": "黄仁勋再赴国会作证前，美股期指涨跌不一，AI颠覆密码学恐慌，量子计算盘前普涨，比特币暴跌11%带崩加密货币板块，黄金再上3700美元",
+          "url": "https://wallstreetcn.com/articles/3787263",
+          "published": "2026-12-03 17:55:33",
+          "summary": "美股盘前，明星科技股涨跌不一，存储芯片概念小幅上涨，SK海力士涨超2%，美光科技涨约1.5%，闪迪涨超1%；Anthropic涨超3%，英伟达跌0.81%。现货黄金日内涨幅达0.1%。布伦特原油下跌0.8%至每桶94.55美元，市场聚焦周五公布的美国非农就业报告。",
           "source": "华尔街见闻头条"
         },
         {
-          "title": "大摩：10月中旬以来，“国家队”累计回补6665亿元A股仓位，还有9998亿未投入市场",
-          "url": "https://wallstreetcn.com/articles/3787179",
-          "published": "",
-          "summary": "四季度以来，全市场股票型ETF净流入近7900亿元，中央汇金等大机构重仓ETF成为资金承接主力（预计在6000亿—7000亿元）。另据大摩测算，10月中旬以来“国家队”已回补超1000亿美元A股仓位，仍有约1500亿美元（约9998亿元人民币）资金尚未重新投入市场。",
+          "title": "延长交易时间，港交所要放大招了",
+          "url": "https://wallstreetcn.com/articles/3787284",
+          "published": "2026-12-03 17:27:35",
+          "summary": "香港交易所提出两项潜在方案：一是在现有开市前时段之前增设早间交易时段，示例时间为香港时间6时至9时；二是在现有收市时间之后增设晚间交易时段，示例时间为香港时间18时至次日凌晨1时。两项方案可以单独考虑，也可以同时推进。",
           "source": "华尔街见闻头条"
         },
         {
-          "title": "C3.ai第二财季收入同比下滑29%，撤回全年指引，盘后股价重挫16% | 财报见闻",
-          "url": "https://wallstreetcn.com/articles/3787226",
-          "published": "2026-12-03 06:00:37",
-          "summary": "企业AI软件公司C3 AI第二财季营收5324.5万美元，较上年同期7514.7万美元下降约29%，订阅收入同比下降约28%。非GAAP毛利率从54%降至45%。公司撤回此前发布的2027财年全年指引，理由是C3 Code驱动的新商业模式降低了短期业绩可预测性，计划公布第三财季业绩时再提供全年指引。",
+          "title": "美众议院下周预计将就永久禁止中国汽车进入美国进行投票，中方：希望美方尊重市场规律，停止将经贸问题政治化",
+          "url": "https://wallstreetcn.com/articles/3787281",
+          "published": "2026-12-03 16:59:43",
+          "summary": "毛宁表示，中国汽车产业的发展为全球消费者提供了高质量高性价比的产品，也为全球绿色低碳转型作出了积极贡献。保护主义只会损害美国企业和消费者的利益，破坏全球产供链的稳定，也不利于世界经济的发展。我们希望美方能够尊重市场规律，停止将经贸问题政治化。",
           "source": "华尔街见闻头条"
         },
         {
-          "title": "被曝白宫叫停后共和党威胁传唤！美商务部长改期出席英伟达听证，两周后闭门作证",
-          "url": "https://wallstreetcn.com/articles/3787224",
-          "published": "2026-12-03 05:45:15",
-          "summary": "卢特尼克原定12月10日出席参议院银行委员会的公开听证。白宫周三否认指示他拒绝作证的本周稍早消息。参院银行委员会确认，卢特尼克推迟一周至12月17日作证，接受闭门、宣誓、记录在案的问询。",
+          "title": "闪迪CEO：NAND现货价下跌不代表需求，大客户不走现货、数据中心才是真正买家",
+          "url": "https://wallstreetcn.com/articles/3787275",
+          "published": "2026-12-03 16:46:28",
+          "summary": "AI需求正重塑NAND市场格局，数据中心已占全球NAND比特出货量约一半，预计一到两年内升至60%。闪迪CEO David Goeckeler指出，大型云厂商主要通过长期协议采购，不依赖现货市场，现货价格难以反映真实需求。随着AI存储需求增长，长期供应协议或将成为支撑行业价格与利润率的关键。",
           "source": "华尔街见闻头条"
         }
       ]
@@ -731,73 +731,73 @@
       "count": 10,
       "articles": [
         {
-          "title": "C3.ai第二财季收入同比下滑29%，撤回全年指引，盘后股价重挫16% | 财报见闻",
-          "url": "https://wallstreetcn.com/articles/3787226",
-          "published": "2026-12-03 06:00:37",
-          "summary": "企业AI软件公司C3 AI第二财季营收5324.5万美元，较上年同期7514.7万美元下降约29%，订阅收入同比下降约28%。非GAAP毛利率从54%降至45%。公司撤回此前发布的2027财年全年指引，理由是C3 Code驱动的新商业模式降低了短期业绩可预测性，计划公布第三财季业绩时再提供全年指引。",
+          "title": "黄仁勋再赴国会作证前，美股期指涨跌不一，AI颠覆密码学恐慌，量子计算盘前普涨，比特币暴跌11%带崩加密货币板块，黄金再上3700美元",
+          "url": "https://wallstreetcn.com/articles/3787263",
+          "published": "2026-12-03 17:55:33",
+          "summary": "美股盘前，明星科技股涨跌不一，存储芯片概念小幅上涨，SK海力士涨超2%，美光科技涨约1.5%，闪迪涨超1%；Anthropic涨超3%，英伟达跌0.81%。现货黄金日内涨幅达0.1%。布伦特原油下跌0.8%至每桶94.55美元，市场聚焦周五公布的美国非农就业报告。",
           "source": "华尔街见闻最新"
         },
         {
-          "title": "被曝白宫叫停后共和党威胁传唤！美商务部长改期出席英伟达听证，两周后闭门作证",
-          "url": "https://wallstreetcn.com/articles/3787224",
-          "published": "2026-12-03 05:45:15",
-          "summary": "卢特尼克原定12月10日出席参议院银行委员会的公开听证。白宫周三否认指示他拒绝作证的本周稍早消息。参院银行委员会确认，卢特尼克推迟一周至12月17日作证，接受闭门、宣誓、记录在案的问询。",
+          "title": "延长交易时间，港交所要放大招了",
+          "url": "https://wallstreetcn.com/articles/3787284",
+          "published": "2026-12-03 17:27:35",
+          "summary": "香港交易所提出两项潜在方案：一是在现有开市前时段之前增设早间交易时段，示例时间为香港时间6时至9时；二是在现有收市时间之后增设晚间交易时段，示例时间为香港时间18时至次日凌晨1时。两项方案可以单独考虑，也可以同时推进。",
           "source": "华尔街见闻最新"
         },
         {
-          "title": "12月3日会员早报：华尔街预计明年AI投资降温 美国警告可能爆发世界级大战",
-          "url": "https://wallstreetcn.com/member/articles/3787225",
-          "published": "2026-12-03 05:45:07",
-          "summary": "美国暴力下修就业数据",
+          "title": "美众议院下周预计将就永久禁止中国汽车进入美国进行投票，中方：希望美方尊重市场规律，停止将经贸问题政治化",
+          "url": "https://wallstreetcn.com/articles/3787281",
+          "published": "2026-12-03 16:59:43",
+          "summary": "毛宁表示，中国汽车产业的发展为全球消费者提供了高质量高性价比的产品，也为全球绿色低碳转型作出了积极贡献。保护主义只会损害美国企业和消费者的利益，破坏全球产供链的稳定，也不利于世界经济的发展。我们希望美方能够尊重市场规律，停止将经贸问题政治化。",
           "source": "华尔街见闻最新"
         },
         {
-          "title": "Snowflake大涨！营收增长加速至43%，AI业务扩张推高成本｜财报见闻",
-          "url": "https://wallstreetcn.com/articles/3787223",
-          "published": "2026-12-03 05:45:02",
-          "summary": "持续更新...",
+          "title": "闪迪CEO：NAND现货价下跌不代表需求，大客户不走现货、数据中心才是真正买家",
+          "url": "https://wallstreetcn.com/articles/3787275",
+          "published": "2026-12-03 16:46:28",
+          "summary": "AI需求正重塑NAND市场格局，数据中心已占全球NAND比特出货量约一半，预计一到两年内升至60%。闪迪CEO David Goeckeler指出，大型云厂商主要通过长期协议采购，不依赖现货市场，现货价格难以反映真实需求。随着AI存储需求增长，长期供应协议或将成为支撑行业价格与利润率的关键。",
           "source": "华尔街见闻最新"
         },
         {
-          "title": "美国政府称AI尚未对加密技术构成广泛威胁，敦促加快网络安全升级",
-          "url": "https://wallstreetcn.com/articles/3787222",
-          "published": "2026-12-03 05:25:01",
-          "summary": "白宫联合美国国家安全局和网络安全局发表声明，近期超级智能领域的进展尚未对相关加密技术构成即时且广泛的威胁。声明强调随着AI能力快速演进，政府和企业需要加快升级数字基础设施和网络安全能力，以应对未来可能出现的风险。",
+          "title": "AI的“达摩克利斯之剑”高悬，加密体系转向后量子密码刻不容缓？",
+          "url": "https://wallstreetcn.com/articles/3787271",
+          "published": "2026-12-03 16:41:57",
+          "summary": "密码学的死讯被夸大了，但密码迁移的紧迫性，显然没有被夸大。",
           "source": "华尔街见闻最新"
         },
         {
-          "title": "欧央行管委Kocher：通胀降温不改前景，仍有必要进一步加息",
-          "url": "https://wallstreetcn.com/articles/3787210",
-          "published": "2026-12-03 05:24:37",
-          "summary": "欧洲央行官员对通胀反弹的警惕并未因近期数据回落而减弱。奥地利央行行长Kocher认为，工资和服务价格上涨可能加剧通胀黏性，预计欧央行新一轮预测将上调2027年通胀预期。若经济和通胀前景没有实质变化，进一步加息仍有必要。他同时支持提高银行最低准备金要求。",
+          "title": "市盈率崩了30%后，法兴认为美股“史诗级杀估值”接近尾声",
+          "url": "https://wallstreetcn.com/articles/3787268",
+          "published": "2026-12-03 16:31:34",
+          "summary": "法兴认为，秋季12%的回调并不罕见，罕见的是市盈率从23.5倍降至16.5倍、估值便宜约30%，创12个月周期最大杀估值，估值已便宜30%，下杀接近尾声。该行2027年基准区间7300至8900点，并将股票仓位下调、债券上调，看好美债与TIPS。不过其前提是美联储3月停止加息，而12月加息几成定局。",
           "source": "华尔街见闻最新"
         },
         {
-          "title": "Salesforce本季指引低于预期，盘后跳水｜财报见闻",
-          "url": "https://wallstreetcn.com/articles/3787221",
-          "published": "2026-12-03 05:07:24",
-          "summary": "更多消息，持续更新中",
+          "title": "美国议员称黄仁勋承认部分英伟达芯片被运到中国，外交部回应：我们对于美国对华出口芯片管制的立场是一贯的",
+          "url": "https://wallstreetcn.com/articles/3787274",
+          "published": "2026-12-03 16:25:10",
+          "summary": "12月3日，外交部发言人毛宁在例行记者会上回应英伟达CEO黄仁勋承认部分芯片被运往中国一事时表示，具体情况不了解，但中方对于美国对华出口芯片管制的立场是一贯的。",
           "source": "华尔街见闻最新"
         },
         {
-          "title": "美财政部明年或发行万亿美元短债，华尔街警告供需失衡将推高融资成本",
-          "url": "https://wallstreetcn.com/articles/3787219",
-          "published": "2026-12-03 04:57:37",
-          "summary": "美国财政部明年拟发行超万亿美元短债，当前占比已处高位。受资金流入放缓及明年2月债务上限解决后新债集中涌入影响，市场承接力面临考验。华尔街警告，供需失衡将推高收益率，进一步加重美国政府的融资负担。",
+          "title": "当国产算力开始用ROI说话：Deepseek和昇腾在用数字告诉我们什么？",
+          "url": "https://wallstreetcn.com/member/articles/3787158",
+          "published": "2026-12-03 16:21:30",
+          "summary": "Deepseek在昇腾950DT超节点上，平均输入98.44K tokens 的场景下，每张卡每小时产生117.9元收入。国产算力第一次被换算成「一张卡一小时能挣多少钱」的量化问题。",
           "source": "华尔街见闻最新"
         },
         {
-          "title": "Meta拟签数百亿美元AI芯片租约，外部算力成为AI投入新路径",
-          "url": "https://wallstreetcn.com/articles/3787220",
-          "published": "2026-12-03 04:57:33",
-          "summary": "Meta正从纯自建AI算力转向灵活租赁，接近与Crux AI及谷歌云达成数百亿美元的长期租赁协议，其中仅Crux AI部分就涉及约375兆瓦算力。此举不仅能缓解Meta自建数据中心的压力、加速获取AI计算资源，还为其未来探索AI云业务、对外溢价出售多余算力奠定基础。",
+          "title": "“比特币是安全的（暂时）”！马斯克回应AI攻破加密算法传闻",
+          "url": "https://wallstreetcn.com/articles/3787269",
+          "published": "2026-12-03 16:03:07",
+          "summary": "科技巨头联合呼吁互联网系统迁移至后量子密码学标准，引发市场对RSA及椭圆曲线等传统加密算法安全性的担忧，重挫加密货币市场，比特币跌超6%。Cloudflare CEO Matthew Prince警告相关底层技术面临风险。马斯克发帖，强调当前高端AI无法攻破底层算法，加密资产“暂时”处于安全状态。",
           "source": "华尔街见闻最新"
         },
         {
-          "title": "俄柴油油轮放弃驶往纽约，特朗普借俄燃料缓解能源紧张的计划受挫",
-          "url": "https://wallstreetcn.com/articles/3787218",
-          "published": "2026-12-03 04:57:29",
-          "summary": "油轮“Agioi Fanendes”号10月底装载近30万桶柴油离开俄罗斯芬兰湾港口时，曾申报的目的地为纽约，但目前已经加速驶离美国海岸；当前没有装载俄燃料的船只预计在美国卸货。买方的核心顾虑在于：美方签发的制裁豁免能否压过2022年禁止进口俄罗斯石油和燃料的法律。",
+          "title": "AI攻破密码、挖掘漏洞能力跃升，网络安全有望成为大模型落地新场景",
+          "url": "https://wallstreetcn.com/articles/3787266",
+          "published": "2026-12-03 15:50:40",
+          "summary": "东方证券认为，网络安全具备任务边界清晰、结果可验证、运行频率高等特点，有望成为大模型率先规模化落地的企业级场景。国内模型已实现多项密码攻击秒级突破，海外模型在CVE漏洞复现和漏洞利用能力上也显著提升。与此同时，AI安全订单增长，数据安全、密码技术和模型防护有望成为企业安全投入的新方向。",
           "source": "华尔街见闻最新"
         }
       ]
@@ -805,8 +805,23 @@
     "gelonghui": {
       "name": "gelonghui",
       "name_cn": "格隆汇快讯",
-      "count": 0,
-      "articles": []
+      "count": 2,
+      "articles": [
+        {
+          "title": "欧元区10月PPI环比1.7%、同比13.1% 均超预期",
+          "url": "https://www.gelonghui.com/live/2792566",
+          "published": "2026-12-03 18:00:52",
+          "summary": "欧元区10月PPI月率 1.7%，预期1.5%，前值由2.50%修正为2.6%；年率 13.1%，预期12.6%，前值由11.10%修正为11.2%。",
+          "source": "格隆汇快讯"
+        },
+        {
+          "title": "现货黄金站上3700美元",
+          "url": "https://www.gelonghui.com/live/2792565",
+          "published": "2026-12-03 17:59:10",
+          "summary": "现货黄金站上3700美元/盎司，日内涨1.08%。纽约期金日内涨1.10%，突破3720美元/盎司。",
+          "source": "格隆汇快讯"
+        }
+      ]
     }
   }
 }
